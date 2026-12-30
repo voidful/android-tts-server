@@ -5,6 +5,8 @@ a second life to your old smartphone, which can now act as a standalone, all-inc
 provider for your speech-based home notification system. For the sake of elasticity,
 the application is highly configurable via Lua scripts.
 
+To check speech queuing on a test device, submit two short phrases that end in different numbers. Record both the response order and the order you hear. A request may return before its phrase finishes playing. For device-specific issues, include the TTS engine and language alongside the [app implementation](app) and [build configuration](build.gradle) you tested.
+
 # For what?
 Android is provided with a great *offline* TTS engine for almost every language on the
 world.
